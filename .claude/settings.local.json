@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ruby -v)",
+      "Bash(jekyll -v)",
+      "Bash(bundle -v)",
+      "Bash(python -m pytest --version)",
+      "Bash(python -m flake8 _test/test_includes.py)",
+      "Bash(python -m pytest _test/test_includes.py -v)",
+      "Bash(python -m flake8 _test/)",
+      "Bash(PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest _test/ --collect-only -q)"
+    ]
+  }
+}
