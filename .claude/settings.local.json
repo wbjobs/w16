@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(ruby --version)",
+      "Bash(bundler --version)"
+    ]
+  }
+}
